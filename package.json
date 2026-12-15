@@ -36,7 +36,7 @@
     "xcraft-core-host": "^3.7.0",
     "xcraft-core-log": "^2.2.0",
     "xcraft-core-transport": "^4.0.0",
-    "xcraft-core-utils": "^4.0.0"
+    "xcraft-core-utils": "^4.23.0"
   },
   "optionalDependencies": {
     "koffi": "^2.15.1"
